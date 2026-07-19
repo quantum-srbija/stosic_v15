@@ -5,7 +5,7 @@ https://github.com/gajaka/luces-pvs-theories
 """
 
 """
-stosic_v15.py — 7-node krug (K=7 / prilagodjenje 7/39) — Transport map stability across boots (GHQ 7/39)
+stosic_v15.py — 7-node krug (K=7 / prilagodjenje 7/39) — Transport map stability across boots (7/39)
 
 Izvor (Stosić / LUCES):
   luces-pvs-theories-main/transport_stability.pvs
@@ -110,7 +110,7 @@ if __name__ == "__main__":
 
 
 """
-[8, 11, 13, 14, 15, 16, 17]
+[8, x, 13, y, 15, z, 17]
 """
 
 
