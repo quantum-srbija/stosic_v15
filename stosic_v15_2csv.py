@@ -113,8 +113,8 @@ if __name__ == "__main__":
 
 
 """
-next_loto:       [8, 9, 10, 35, 37, 38, 39]
-next_loto_plus:  [2, 18, 19, 20, 21, 22, 23]
+next_loto:       [8, x, 10, y, 37, z, 39]
+next_loto_plus:  [2, x, 19, y, 21, z, 23]
 """
 
 
